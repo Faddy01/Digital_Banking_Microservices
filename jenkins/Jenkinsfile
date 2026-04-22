@@ -1,0 +1,9 @@
+pipeline {
+ agent any
+ stages {
+  stage('Build'){steps{echo 'Build all services'}}
+  stage('Test'){steps{echo 'Run tests'}}
+  stage('Docker'){steps{echo 'Build images'}}
+  stage('Deploy'){steps{echo 'Deploy via ArgoCD'}}
+ }
+}
